@@ -165,3 +165,13 @@ We welcome contributions of all kinds! Here's how you can help:
 | [josecarpio99](https://github.com/josecarpio99) | [![Avatar](https://github.com/josecarpio99.png?size=50)](https://github.com/josecarpio99) |
 
 
+
+
+---
+
+## Proof and links
+
+- **444 stars / 169 forks** (measured with `gh api` on 2026-12-14). Multi-warehouse inventory, sales, purchases and reports for SMEs.
+- Built by [Zakaria Labib](https://github.com/Zakarialabib) - [profile and other projects](https://github.com/Zakarialabib/zakarialabib).
+- Related: [Laravel-Ecommerce](https://github.com/Zakarialabib/Laravel-Ecommerce), [smeMaster](https://github.com/Zakarialabib/smeMaster), and public Rust crates [tv-rs](https://github.com/Zakarialabib/tv-rs), [cctv-rs](https://github.com/Zakarialabib/cctv-rs), [mediamaster-rs](https://github.com/Zakarialabib/mediamaster-rs).
+- Open to Laravel/PHP work: issues, discussions and stars are the best signal.
